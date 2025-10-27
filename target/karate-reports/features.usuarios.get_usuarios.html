@@ -1,0 +1,2747 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"f7581424-72d6-410f-bf1e-b1270c0fa2de",karate_version:"1.4.1",karate_meta:null});
+  }
+});
+</script>
+
+    <title>features.usuarios.get_usuarios</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">3</div>
+      <div id="nav-fail" class="bg-danger">0</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-10-27 01:39:47 a. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:9]"><span>[1:9]</span> <span>Obtener todos los usuarios registrados</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2.1:23]"><span>[2.1:23]</span> <span>Obtener usuarios filtrando por parámetros válidos</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2.2:24]"><span>[2.2:24]</span> <span>Obtener usuarios filtrando por parámetros válidos</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">features/usuarios/get_usuarios.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Obtener lista de usuarios - ServeRest</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:9]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">listar</a><a class="badge badge-primary" href="karate-tags.html">usuarios</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:9]</span>
+                <span class="scenario-name">Obtener todos los usuarios registrados</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1162</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:9]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:9]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">01:39:44.943 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:9]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure headers = { &#39;Content-Type&#39;: &#39;application/json&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:9]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>path usuarios = &#39;/usuarios&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.10">
+      <div class="step-ref passed">10</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1156</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.10">01:39:44.960 request:
+1 &gt; GET https://serverest.dev/usuarios
+1 &gt; Content-Type: application/json
+1 &gt; Host: serverest.dev
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.16)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+01:39:46.104 response time in milliseconds: 1143
+1 &lt; 200
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-download-options: noopen
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-xss-protection: 1; mode=block
+1 &lt; content-type: application/json; charset=utf-8
+1 &lt; x-cloud-trace-context: 10d46cc6d2f6c013a61f8f7e0ddaebfb
+1 &lt; date: Mon, 27 Oct 2025 06:39:45 GMT
+1 &lt; server: Google Frontend
+1 &lt; Content-Length: 70294
+{
+    &quot;quantidade&quot;: 285,
+    &quot;usuarios&quot;: [
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.7eea5191-e0f8-4373-8564-e28175d7ca2a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;0KOm8eXZWjD7X0KY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.db00416b-b43d-4efc-a423-d1a6e0d9611a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;0ROKW549yDJ1Bgfz&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;jos&quot;,
+            &quot;email&quot;: &quot;beltrfgasaasdsano@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;0uxuPY0cbmQhpEz1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.a6cba144-3c50-4eed-a339-59bed1539a91@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;13NR2Vi1rJVXW680&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.33fde114-89ad-4a15-afc1-e4da0166e961@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;1Sa3JRk3viHUBMHE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.6321a258-d170-4149-a7c2-634c943dedf9@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;1UB0EsKzdnW0Wtb4&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.7e2a7283-6033-432a-b059-bdacfd26805c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;28xiGyMZpYQ0adQH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.48a41e43-3145-439d-a826-2ee63b4cfe99@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;2AEwZo8AhWG8l4DV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.597c1b8e-e8ca-40a8-940d-8c06e5cd81d8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;2C8eTZh5ntRhbbCY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b280697b-993b-4d36-bb69-6a159b52de68@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;2M6EqD6NXP6slDbD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4cceca35-bdf8-4278-9f6d-670f54280abe@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;2X2Zv8pWJwKCtrlK&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Aaron&quot;,
+            &quot;email&quot;: &quot;aaronlebsack.Hartmann33@serverest.dev&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;2hvqfwTK1nc7JRaE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e540ed6e-6427-4e6c-95e2-a3a20599c75c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;2kNrL3GE8YWAkxmD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.49c6321a-906f-45c2-baef-8573a6c58a57@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;36XAZGKlhB98A9bC&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.3cda03f6-8987-442b-b8b8-31af2560650e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;3Kj3RREtpCHw7RCb&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Sheryl DuBuque&quot;,
+            &quot;email&quot;: &quot;Virgie.Steuber80@yahoo.com&quot;,
+            &quot;password&quot;: &quot;123&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;3RinKLXz7REdk2yP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b7a83d23-4021-45c8-9104-3e95be42caa4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;3nCovliapWSd4gAi&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Fulano da Silva&quot;,
+            &quot;email&quot;: &quot;beltrano@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;3y52EVn7xypziTEf&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.46336a4c-b3b5-4fad-a863-469d8de53434@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;42kFGbJzhMpsg4dm&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e9218afe-66fa-486a-8eff-691c1be6148c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;4HVG6cCbFh3T7T6W&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.15ad1c9b-57b4-4e41-9a9e-f7f407b11419@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;4tvAK0q4OjHrj8PY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.8a5f8c85-a7e6-42ca-a98f-7bb7e94ea0fc@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;5FspWjwxpD6OO2BB&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d46eb745-1131-4d72-8d72-afc2f236593c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;5ciZk4qNkpyXeCjS&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.26870b9e-dd68-48a9-bdcc-07bcab63ee98@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;5rio2TzjEKJvNe6n&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.40eb4d9f-ad9f-405b-8f45-d9c4d38dba44@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;5u3vc19HpYVzkxQt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.6f6726f0-271b-43b8-85f0-f02c051d2ccc@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;6085BjJVEWyD6miJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Test User&quot;,
+            &quot;email&quot;: &quot;test1761534893282@example.com&quot;,
+            &quot;password&quot;: &quot;test123&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;6DDpgGNosamJwLjP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f906b0e3-0abd-440f-a4b6-7193ee5ddfdb@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;6MTNOZOuXsqwxFI4&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.744a6391-189c-476e-a6e3-89a2b2b760f4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;6d6hv7MCYLjeCxZX&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Nuevo&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b2d80fe9-2cbc-4ec0-be0a-fdf770d5318c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;6oSUmS68iDebOvCJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b3f51cf6-4698-4dd5-a261-6878136ca3a7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;70TSfxXiBni8HqBQ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e1cb06b6-41d4-4df8-bd60-18673cc7a61a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7AWvwbzzmbss5p70&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.aa361761-33c5-4060-9c97-6b996cc01c7e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7fvLIiLQy5At4czh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.833b239c-04ce-42ff-ab19-b28e8c73ee69@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7trRpntzJ4nm5sKZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.a49003f4-45c6-488c-9430-ff4138892a60@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;8HAUyaqtbzm2Fu0N&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.bf64ce4c-b4c9-43e9-99a1-1f13dbe58ca4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;8jPI5Uc61u1wH49y&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b8d6f052-944a-461d-95e5-9974324c94f1@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;8qT97EUosiEcz3Zj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c41d2a7c-a24a-4849-b065-1bf5e1fda85e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;9RTNjtL3moFHHaLM&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e8975483-eac2-4f90-ae69-73f441f6e08d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;9es5RWA4WzgLWHyt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.df51339b-6b87-4d9c-a8cd-8685ef529854@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;A2GEBTCu1tD5AoUC&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.685864bd-4eaf-4ad0-af00-2b2f18bb7fe5@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;AGdFuvVgNyGopWJ2&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.166447d0-88c3-40f8-a138-906784d155d8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ANgJla6xQIbvC7AV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Test Robot&quot;,
+            &quot;email&quot;: &quot;robot_test_user_1761531440@example.com&quot;,
+            &quot;password&quot;: &quot;Test1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;AOL7z7V7fYiQStGI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.438166ab-b025-4ace-9cba-8dac83cdfeae@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;AUEFp8TGF9UOJ6Kv&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f5f731e6-d46a-409e-b6b1-9377e2e693eb@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;BH3hb6DBkS8H0l5f&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b173a648-898e-470d-b1e4-47b861e5b565@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;BYpIxt0np729JHgA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.9fa3424a-d8bf-4d62-a203-6668699cb05f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;BcNUGGQ0l9qgrXjn&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.32385176-13c3-4369-b2f0-705e84a9a41d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;BmRMMqzcXNIsvrYK&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e259ac33-ecca-47ec-b0a4-4b835c7aa624@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;CINq47xaSIJlhM5q&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.6223672f-0e15-4b17-a1a5-f5455f26c6c8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;CmSvGKscXDpGB2Oe&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.43b65cc9-1c5a-410e-8ef0-923d5f2eb64b@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;CnuN5L6g2rf7mUDr&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.522cae5e-ff0d-4230-b89d-a42a2808f42c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;CsW5FRasvmdOYULv&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.84e2491e-0c4e-4c6d-8998-d1315e448268@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;CyNM1WLt26ixdxAr&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.51bccb74-7b6f-4eda-9090-09987b676c4e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;CyrIsYY1fsKxk8pe&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.933bf074-3a12-47d4-90d6-00ec133c34cc@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;D1xMSTxo9CVa4YMA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Marcus Novais&quot;,
+            &quot;email&quot;: &quot;grupo.qa@eu-qa.com.br&quot;,
+            &quot;password&quot;: &quot;12345&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;D3GHI9o7rIM3lZWY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Garrett Boehm&quot;,
+            &quot;email&quot;: &quot;garrettboehm_McCullough@serverest.dev&quot;,
+            &quot;password&quot;: &quot;ckA7hmRf1HlR&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;DTfg1RVy51lfdA8P&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.3e4cd8d5-9e33-4e53-b54f-77c84edfb4f8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;DXrFRYZARliDTKB8&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.31f363f3-a98a-462a-a6f8-9780e636f661@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;DZBj14KbCD3FTJ6m&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1c538199-d342-4dd3-a588-27ffa4be6108@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Dk502FS5gHYopqpc&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1093b48b-eb7e-4b22-857d-f74b37de1a79@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;DthOnedCPpwGf8Tm&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.48aaecab-671a-4b5d-98ab-3ab47d14d9cc@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;EHizWxAeOzl203x1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.8a7634e1-7436-4761-a15d-b4106fab0422@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;EOrZHJH1bzEcZLcF&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.cd4399a1-6556-4af1-b914-262be1d91424@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;EuwUD9QDkTm5szRc&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.cb36a695-14b0-49cc-85e1-6130ce96af90@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;FIBlPxGP1y6yrO9C&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.dda98880-d5f2-4885-8adf-f6fbb5f44386@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;FXRAGKjdbLYH1s3P&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4729738c-bb90-4905-9989-a3dbd81c859e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;FZBTCpwfqFIZ1h7i&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1465509a-2177-493f-95a7-9400e18245e1@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;FnQlWamZyilt9Rw7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.7cb93d51-ce5d-4d9d-b687-1f2e2acfdc8a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;FzW9i5geD6JDvvDS&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.16352fd5-ec1c-4a21-9d36-84390a4e1f62@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;G1XESC7bgWJSMml8&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.68cff29c-b3b5-4676-aa4a-443b70c90880@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;G6j0GPZ0w24ikuFF&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.333c3ce9-7e60-4694-aec0-0d6efd29185b@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;GVgCQZkORRpCYWnL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ea88cb17-2dfc-4b30-be64-71041b34881a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Gd7JNOrLDBnhataz&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d8cd7166-bdf5-49a7-8e44-7c8c87c06e18@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;GjFU9ZgN8r16G5y7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f2f24354-b2f7-49f3-af64-a87471e54f3c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Gl7i5kdeY59Z3IZB&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 7797&quot;,
+            &quot;email&quot;: &quot;name.7797@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;GstIS4OgZJu5Z5pt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Eliminar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4473b95d-2d63-4c15-a510-061c70d8fab1@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;GtFjsT4uEbx6qFQ8&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Ted Grimes&quot;,
+            &quot;email&quot;: &quot;tedgrimes_Stehr@serverest.dev&quot;,
+            &quot;password&quot;: &quot;jBM4RS4iIDdq&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;GuPiLm51C6twndRJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Rudy Flatley&quot;,
+            &quot;email&quot;: &quot;rudyflatley_Raynor@serverest.dev&quot;,
+            &quot;password&quot;: &quot;5byfvI5IC2YV&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Gyh5c0PV5ZclDwqI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.3dccfee1-41f9-4935-86b4-b23860d7c6b1@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;HM5B1eyD5jfhzM3G&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Dr. Adam Keebler III&quot;,
+            &quot;email&quot;: &quot;dr.adamkeebleriii_Jenkins51@serverest.dev&quot;,
+            &quot;password&quot;: &quot;ZunoT6XjDsE3&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Hxoxc8K0DYdhivXb&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;João&quot;,
+            &quot;email&quot;: &quot;joao1761535476658@teste.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;HyqOr854ER5h6Q8S&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e16c90e0-85b9-4528-9898-36082c7a2c82@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;I7g1djjEQS2HIJ8K&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.922209dd-7a05-4f22-ab4a-c1585b3cef87@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;I93v0GuCsKAI6Hab&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.0da9fde8-b508-4e32-9999-eead8c2d82da@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;IDFiRGtcHpiNCXYZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fc9404b3-335b-4af3-83a7-9aea6da68ed3@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;IO6zcBt5X2S0vHO3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Cary Corkery&quot;,
+            &quot;email&quot;: &quot;carycorkery.Bosco@serverest.dev&quot;,
+            &quot;password&quot;: &quot;uXuJ88p04cAR&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;IW9ZhT27ax7GtIKr&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ef65676c-acd3-49fd-8756-d45ab8a442f1@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;IYHoQzkwjBWiNl92&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1ef44328-0ae4-42c9-9d25-6bd62c457793@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Iiqp2xJRWuI4E5hy&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e3b0d329-23a9-44f5-a63a-bd2988c1bfc4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;JOodute56k9DNXlY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.84aaae5b-43b4-4cc2-9a29-78b3db6c4741@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Jlo45NHz2vgSId6z&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f77b19e6-ff8b-4035-8a93-730794181c24@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;K2RMVUQYFQSSHLnu&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.89cd3988-31f4-4550-a5ee-01ed4763909e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;KJgtiTpek7Tc21BA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Teste.QA&quot;,
+            &quot;email&quot;: &quot;teste.qa@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;KKoytiKyskpkniqw&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Rosemarie Nicolas&quot;,
+            &quot;email&quot;: &quot;rosemarienicolas70@serverest.dev&quot;,
+            &quot;password&quot;: &quot;g8dCvOIETMOl&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Kjgh13kI8hCp81uI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Buscar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.399d0309-2f96-42ed-bc51-52d350542e22@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;KuCtolWn8xq0pgm9&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Sergio Reynolds V&quot;,
+            &quot;email&quot;: &quot;sergioreynoldsv34@serverest.dev&quot;,
+            &quot;password&quot;: &quot;BaODdYkppRDa&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;L3IUCNjqys1Yb7U3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.01e64100-6976-4e53-b206-dbbce8ab570b@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;L9Mg1nwXBvBI9IqV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 579&quot;,
+            &quot;email&quot;: &quot;name.579@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;LDKDMNPI72bPms7e&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.51cbe314-e090-4d67-96c0-ffdf7b2192e5@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;LHpyUPdgQufxer3k&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fa7518ce-0cdf-4eed-ba9c-94507c833864@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;LN61bkWA8ZdX6Iv3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c8c625cc-8815-48fa-9c81-1540cd5b9eac@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;LejdEVTcnsuTOPoV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.3e1bf6c2-059d-4105-b8e9-ed8b4944f0b2@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Lfv0jXtUVHEv5c52&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.984e7bb8-cb1f-4913-ae80-ba0234e198a4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;LsSuN9KaAS1CUGQE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.247c8b61-592d-4384-b3e7-f1a95e066f91@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;MC28P22Z0edecIuk&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Nuevo&quot;,
+            &quot;email&quot;: &quot;usuario.karate.728c1c14-3a92-4b69-86aa-1d956510b94c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;MDLvCVdEACbKClEH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Test Robot&quot;,
+            &quot;email&quot;: &quot;test_user@example.com&quot;,
+            &quot;password&quot;: &quot;Test1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;MfBIzkS9cBLmJrAi&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Isabel Hand&quot;,
+            &quot;email&quot;: &quot;isabelhand.Harris@serverest.dev&quot;,
+            &quot;password&quot;: &quot;Ka84I4uwmlsS&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;MhM2yRwgFQImcvjj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e8f1c7f8-b520-451c-a74e-c61aa40cc651@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Mo5jeHvnKyHKHzN9&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;João&quot;,
+            &quot;email&quot;: &quot;joao.novo1761535478202@teste.com&quot;,
+            &quot;password&quot;: &quot;654321&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;N1o9DeALFnYdv8UZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d964c5e7-f2c3-4ea2-b9fd-ed97fc7587af@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;OGrUInNW9oroqlp2&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1398bdda-b536-41c3-ae71-8129a5cdcf23@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;OObVxJ3WdAqODhOP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ac23a2d7-b91c-40a9-8ee5-560549c96aa6@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;OhZM7hQTZHscpWBA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.25db1ead-227a-4033-a78f-36d84d9ddada@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Oq9WygLXOSW7Yqwe&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e8f45e33-e8d9-4e87-be19-3e133adc6b83@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;PfHyZqUm5sM5qvjW&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.863ab7fe-3860-4f77-825e-400122f25923@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Pt7bZqgKydj2XSqM&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.bc6dc74f-c93c-4091-a2ad-98b3fed97272@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;PxY01gLwOQGA0JD5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Johnny Bosco&quot;,
+            &quot;email&quot;: &quot;johnnybosco_Ledner16@serverest.dev&quot;,
+            &quot;password&quot;: &quot;kuEl2KeiwDXU&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;QLAYsWVHDMqAKsWR&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Buscar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.164dded4-39a2-4117-a9cc-ec3e28318104@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Qg584hXvIBnwrUH5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.8234f44d-9b08-4de8-a127-3d4528f32f5e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;R5TrjDrJsEaXnpK1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.444359f4-6ad6-416b-94d0-14545fafc52a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;RJSDlQtqXypr837h&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.24dfff27-beec-4b13-9248-e962b26d5e8d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;RK2Ha7wYky72AfAt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d6f8a0cf-b46f-4654-a380-7f18e8f13149@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;RLS9hxIZih2CQOt5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.2fcf1804-0a0d-46f4-b673-3fc454eaba38@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;RjoLUkG2aoggBuvq&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d8ce97c0-568e-46c1-835c-4a03e134ac76@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;RteUkbnyN4fDn5nh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fba3724c-220e-4c8c-bd78-4f4d67b12588@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SAyLEgdO92u5XY9F&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b9396bb1-414e-4e9a-8f1e-e5293f7888a7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SEBgfTDyUvLaIre5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;João&quot;,
+            &quot;email&quot;: &quot;joao1761535476748@teste.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SVdntpdWzk8OaPrg&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.25c57ce5-5662-405b-8eb2-01d3afb56020@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SoekH1BhgUao1EEO&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.83b7aa60-c97d-4e48-90cb-1da1ca01bc30@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Spv6zq00j8cPIfye&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.0bf8f4de-fc0e-45a2-9ba1-2e2f7276d537@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SuguNf92rhzdkIc5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuário Teste API&quot;,
+            &quot;email&quot;: &quot;teste1761535476966@api.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Sx2pdE49ijwObDmB&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c1b94a7b-4ea6-4d53-a9f3-54a720cb5b87@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;TMi9RIPTHwoidvHP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.70c25e38-fa03-47dd-b380-24bbc12e5eea@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;TS7BOLrmPBzXydVJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4022d7e0-7fff-414e-9a0e-cb1a2c314219@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;TsohvDMjWVt4wien&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.9ae379b9-0abd-4a0d-9c37-1c5c8defb959@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Tvk9itD4Uz9lo1Z6&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.14687cb7-3517-4717-bfb1-f3e7c090d3f9@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;TxdbHTpJLJnluVnY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;leo_junior&quot;,
+            &quot;email&quot;: &quot;leo_junior@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;U252J4jt4vF0XBpJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.007f961d-9be9-4f1d-b24d-cc68145f7476@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;U3CLD3XtdPSqSneb&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Actualizar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.944013cf-4e2e-4af7-b283-549d1a2d892e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;UH3MyrrtDvd85RNy&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4d04c456-c7d7-4971-8ec6-1601a43c55e4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;UKC2j67D2hMVvnKC&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ed9051a1-06c6-4e18-be40-a807996c3118@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;V5P38V67o2SDUdc1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.8b873bcb-f5cb-4be0-8fdc-3885a7b06f8f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;VC9IRaPLO1zHyG5W&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.71e1bc13-922e-4b1e-8eb3-4cbe7d3f227a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;VLwZrJG8ZbthyUxC&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Samuel Graham MD&quot;,
+            &quot;email&quot;: &quot;samuelgrahammd78@serverest.dev&quot;,
+            &quot;password&quot;: &quot;qvX4KG_bhISp&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;VieFfdH1fbQcRLpL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Dr. Alfonso Bergnaum&quot;,
+            &quot;email&quot;: &quot;dr.alfonsobergnaum_Doyle24@serverest.dev&quot;,
+            &quot;password&quot;: &quot;HVUAMJ3CzZ2k&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;VvGYfi46WUOMEuNt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.0c358297-39b5-4178-8cd1-9942fffbc9bd@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;VwnOzVMI6PiXwayK&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e2cc0ca5-80ff-4822-bfa1-9cebf77fa5e5@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;WVAzpSRqs0k1FJ5G&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.796d88e7-c8d9-4f9e-ab17-aaad1d5b9d80@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;WXoQHJjOwO2FIZv8&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.5c5369d8-f7a8-483d-9a5f-a34a5186050a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;WbBR9MF9PDqD7zNK&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.7a539433-14db-4788-ba07-caae22defb5c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;X3ICyqY4ekTn8rEJ&quot;
+        },
+        {
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;email&quot;: &quot;toni.lowe@hotmail.com&quot;,
+            &quot;nome&quot;: &quot;Tandra Kunze&quot;,
+            &quot;password&quot;: &quot;password&quot;,
+            &quot;_id&quot;: &quot;X5fwXWgWiu8hn1Bo&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1ac65b62-beea-49d1-aa97-b7037369708d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;X8JkALUG90KAg2Fj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.41a8abf4-fa0a-42ac-adc9-d1b8a7b4637f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;XHUboxyhnh8xZHUW&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d9cec1d5-ba8b-466d-8a90-3fa48dfb48ae@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;XSs7Y0gkhXGJ2Xew&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.5ae283fb-c3bf-4fe1-94af-69d15ecc3518@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;XXW4eUkikGMmA8Lq&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 4625&quot;,
+            &quot;email&quot;: &quot;name.4625@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Y9hqCnYIok910jM7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.75c683e4-4706-422e-bd35-5e8a49fbffda@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;YJH2Omy8aKhbuckO&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.82c53d9f-0dce-4ecf-8e17-b15ccd1600b6@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;YKhmiVtGcwN1KdvJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Buscar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e9581ff6-dc4e-4243-b9a3-1e831cfc4db1@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;YQdPvVGtteqFPSZB&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.64dcee13-78c2-4792-895f-1d410b9f4b91@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;YRmIPMBlowurOGpX&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.0517dfec-2604-4116-8405-e658054e9cdc@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;YnqvA41KgjQ8beNZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Duplicado QA&quot;,
+            &quot;email&quot;: &quot;admin.qa.1761289133@exemplo.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;YvTnHvLfxnTiz1iW&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 5923&quot;,
+            &quot;email&quot;: &quot;name.5923@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Z5zA0UH96ZOX5QEz&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Teste&quot;,
+            &quot;email&quot;: &quot;teste_123@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Z7RKr0wdsXxL6qix&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e883e462-2b16-40d9-b2e5-7ae548e47af8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZH6Dv4FKJvekNZBM&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1e9a54b4-41b1-4ef1-be4d-ba57c56c5725@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZOvB6OYw8xzuv8Au&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1ab1034e-5a6a-4af5-ac16-a8db382a43d5@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZSYAenBuoxxiaYRe&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c0eb8bb1-2449-4938-bca5-e92cafc819a7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZgK2Ugt79iYBDSYH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d919f03e-f461-41cf-94a1-4be600cc723f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Zu1SCfqXUjadzORY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.66ece159-41c3-43a5-a912-6e0c34e9e7f0@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;a05SYtkQoqQjpD49&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.345c3edc-3df4-4259-b596-54377de67fff@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;a1Zlp9lapgtzwTlL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Muriel Fahey&quot;,
+            &quot;email&quot;: &quot;Angeline85@gmail.com&quot;,
+            &quot;password&quot;: &quot;eAXhROEU_L&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;a7cC4F5SV7j13elL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4cddf66b-33d9-4597-a159-33f42a584c1d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;adBKIaxTfPaL0L7r&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.a76d1bb4-a345-4cc4-8de2-7a614d4d90c0@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;akz1PVyxap3c2Koa&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fb0304f2-8197-410c-b844-3d05ea11903e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;atcSrD4qJBVFtPKT&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4c35eefc-94d1-45bf-8499-a6cca984ef2f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;b6tkLfvEEc2p8I0j&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.3b81525f-5edd-4d99-90d0-04025c12bd66@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;bEW5m1MCv5yyJC6V&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4ff2c9f3-f9ab-43fd-acc8-1b5e40532d47@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;bYUACpiLD7EIDnVL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.4eeff08f-8962-4f21-9165-b31c9ca17a08@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;bZe5rrL5XvQXslQN&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ab45b36d-9d2b-46af-85b4-4bca4e8897bb@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;bcE7lsHY9MUtS0m5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.0403f26b-ce08-4941-96a2-30ea7ad9f2b2@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;cBYbUZWTLo7JKrRu&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d5527470-b9bc-46c7-8340-5cab4e10b9fb@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;cMudrifRh3xip2PI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.de44a2b3-2595-4902-b97e-8100526fd71c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ccS9XupfR28lo5Ig&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.18c20264-10de-48a9-bd24-b761f0c118ac@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;d9W8OeyKhhsjndxs&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Eliminar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.dd4857e9-d172-41f2-b7a9-15dd07213a7b@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dQRSyiRBF4zubWWe&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d4a19998-891a-434f-a836-ecb9ebe34f01@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dj6Ocm4rdZcljohg&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.66d1a7f8-c4cb-4c67-b1a8-c725b141236c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dmqz5n3QSxc87KGE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f7e6f4a7-511b-4c89-b32a-4527d66e3333@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dpVFHjbJJCfU7gHg&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.385cce7f-1649-4ccb-a88e-f69256afa24f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dyMId2TheqPcOKKh&quot;
+        },
+        {
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;email&quot;: &quot;janyce.leuschke@gmail.com&quot;,
+            &quot;nome&quot;: &quot;Dr. Lynsey Conroy&quot;,
+            &quot;password&quot;: &quot;password&quot;,
+            &quot;_id&quot;: &quot;eI6wTYIzQkifAKwN&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Test Robot&quot;,
+            &quot;email&quot;: &quot;robot_test_user_1761532627@example.com&quot;,
+            &quot;password&quot;: &quot;Test1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;eQnn4Y2G0hS7DpPH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.90ff0eae-89b2-470e-9b55-8869b304b8f0@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;eRlZA1AVuMEtTgbx&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Kristina Pfannerstill&quot;,
+            &quot;email&quot;: &quot;kristinapfannerstill20@serverest.dev&quot;,
+            &quot;password&quot;: &quot;djXFQWOXXIiI&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;eooxrSMg50cQHevk&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;noexiste@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ezJoLT9AyLizUBZF&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d64159f9-52f4-442d-b0c8-c1706abac22a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;f3zJtSzwBIOCUR9V&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 8624&quot;,
+            &quot;email&quot;: &quot;name.8624@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;fBDZyplk9xHZz2se&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.2b4ef792-5098-4181-a75f-51b022de8186@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;fjiFPSelaM63RTKn&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Craig Muller&quot;,
+            &quot;email&quot;: &quot;craigmuller52@serverest.dev&quot;,
+            &quot;password&quot;: &quot;pLFDHEdtgntB&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;fqxpuxKaiyJrawzU&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Fulano da Silva&quot;,
+            &quot;email&quot;: &quot;beltrana@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;g9n7Ssru7bb9Y6bx&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 7502&quot;,
+            &quot;email&quot;: &quot;name.7502@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;gKlpnkJjnsRiG4GN&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f5a9e46f-4eae-4d0c-94b9-4ba463b2285f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;gMwFBseyl4g0ykVP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Nuevo&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fdcda947-fc84-424c-a0fd-33b42d59a0c7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;gObPgexxjkt9B4Cx&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1c712a4a-4699-4674-9a14-eb0bc3a4011f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ggY1wfm7Pk8IayOt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ceae7800-f893-4076-8724-6b49d2118a49@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;gjGRYIc1IoZEOijL&quot;
+        },
+        {
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;email&quot;: &quot;reiload@gmail.com&quot;,
+            &quot;nome&quot;: &quot;full_name&quot;,
+            &quot;password&quot;: &quot;password&quot;,
+            &quot;_id&quot;: &quot;gzQ7OEQOpavvuUAm&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fb970beb-010a-4a4e-bbd6-b7dfd6492b65@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;h6FZW8oX0CpR9Ybh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.421f94a3-6e11-4c60-a149-6f8462d3b06d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;h6I3Khz4EXd5jGRD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.56d574e5-22a4-4cd5-af38-ae4de0502a6f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;hA0QLD9KjzVPL8sS&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fb0afef7-19cc-47d4-9203-6a38c8ab72df@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;hp4x7C7KK4hsgvZn&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Eliminar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d9f448b3-aee5-47d3-a3eb-855366f5bcbc@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;iAomiG2i6TMGeX3M&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b42a3089-eec8-4967-a7f1-1674a784ae5e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;iR5YHhgQiXDXeifl&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Buscar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.17fcebe4-54d5-4d1d-a34c-08a113342608@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;iUuy8u5hVjZlz9rA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1d9c64a3-1fe1-4ffa-841a-86e08ff4392c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;iZj3WyOitrZep9Wt&quot;
+        },
+        {
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;email&quot;: &quot;rico.treutel@hotmail.com&quot;,
+            &quot;nome&quot;: &quot;Tessie Ziemann&quot;,
+            &quot;password&quot;: &quot;password&quot;,
+            &quot;_id&quot;: &quot;iarLxMJeqkYPCcvp&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e759b74d-329e-480a-91a1-c711628476c4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ieSunneIQaNTotjJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Eliminar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.70fd9ac9-80c7-4c77-bfdf-b8cbd887d488@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ipqoCrvKynsFXbgF&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e95ced5c-ebfa-4ade-9aa8-ea528b42686e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;j5R6TtQ5AwtBD6ZG&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Actualizar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.9ec513da-c1a3-481d-965d-34e8b17c104f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;j84EkKseXuh0zwzt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Dr. Wilbur Cole&quot;,
+            &quot;email&quot;: &quot;dr.wilburcole.Oberbrunner95@serverest.dev&quot;,
+            &quot;password&quot;: &quot;4sfldG_5RrVW&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;jNjmOg469D1gtINL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.8f694d52-89e2-4ea2-a145-d2e37605f155@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;jThIUFveGD0oF89X&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Actualizar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.6ed02f25-efce-4eec-ba7b-d27b05d9d634@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;jWSp57e7swHPnRTu&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.8e3af5e5-46e0-4ef3-a829-a96537e931d7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;jZvY9enMuUx6pALb&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.185f0f7e-cc7f-4b3c-b48c-e201d656e990@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;jfY0jdxeptt6oWSY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b1dafeb6-7009-4fe9-86b5-cb61cd0bf879@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;jiz8ISmc3UIxWdVh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Eu QA Marcus Novais&quot;,
+            &quot;email&quot;: &quot;eu-qa@eu-qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;k4fpsp4qnRhCdMLW&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ff6f2c77-ed41-4ee2-b6b7-19dfd30a24f0@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;kB4iRi9h0c11Q6Cp&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.31f1adaf-ec23-460f-8300-9c9052bee1aa@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;kgHBpDdXnTG32B4z&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.40d58431-5b63-4cf5-b744-7e4dfa9359d5@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;kli0Xy58LsmDdO78&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.0024730c-f762-4069-b874-a012c0165b0b@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;kvqGTPe7WBdxDkKV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Eu QA Marcus Novais&quot;,
+            &quot;email&quot;: &quot;grupo.qa@com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;kxrmM24YG58vqQWI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Dr. Ella Hodkiewicz&quot;,
+            &quot;email&quot;: &quot;Cordia.Turner@gmail.com&quot;,
+            &quot;password&quot;: &quot;EwMolVtk0s&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;l7fAZgoUBLVU7Ww9&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Wyatt Tyler&quot;,
+            &quot;email&quot;: &quot;david62@example.net&quot;,
+            &quot;password&quot;: &quot;*Z%0alArn^&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;l8QwhJyoYJAX2uZb&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.acd476af-61f1-4714-b64e-af3a650341f6@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;lNGkWrKx4T7gavTt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e05bb43a-de80-4237-afdc-d8bdef45f29e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;lfxwBTU8e2dgA9dZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.9a09b82f-aa51-4648-bd48-cb72b2b24e63@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;lg1TQib03cATlyMP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.687baf65-848e-4b39-88db-075682befa11@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;lotgPzbR5iqfmyko&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.a4df83f6-8609-4e63-9a25-bf90a13fbd02@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;lvtqOm7rolgqCu9r&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Buscar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d1270eb5-a9ab-497d-bc8b-b29a3216f0f8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mDGDQlWkf6cAnVTi&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c840c374-49e6-41fb-9aff-f0c0970c654e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mFDjAPFYweyl7rfN&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.84858c01-d9c3-4e8e-ac24-ae4435fcf71e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mPWKbq4eYP5Y3Fea&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.9b0f1ba4-f5ea-407f-960e-fb715967b7d0@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mm4pm9jR1sIHTchU&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Eliminar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.5181b56a-6682-469d-aa15-510046367180@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mpXy9nIldm2eL3dD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c08ad49f-69d1-4260-8fc6-22aaf639b62a@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mslwNl0v4qUoaNs8&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.f1a5208c-e357-4ab9-be02-b9cb1ab9e508@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;o4Gz6xYNROnWOjgR&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Actualizar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.b40b4755-c5ee-4b72-935b-28e4f7c5ed78@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ofePWwsNj7xeaAhV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.915f2b15-ccac-45c6-963d-840c21c00671@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;p3LBtcGbcTtDUafZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.65eb5792-5b12-4d5b-88c4-511110368888@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;p3TFM03TPZuqn7mR&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 1775&quot;,
+            &quot;email&quot;: &quot;name.1775@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pJ8oBnAdoW1okwJ7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.111112e0-28ab-4a63-a837-f3a7739e5653@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pNEd4oNDcKkvTBhO&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.5a0a4239-5691-4f73-ab10-4b89bc0c2ffb@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pc57pX0KqgCgeYjN&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.a593d31c-71a7-41fb-bfac-a7453a614aa0@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pcQfku3sD3HqcRBh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.73ca909e-4fa0-42dd-a7fd-e265ead6e6be@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pouCFMw3a6MzYpYH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.76d2602d-bece-47bd-95b8-8bf433efffd8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pxFScSqaomvrCXoj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Nuevo&quot;,
+            &quot;email&quot;: &quot;usuario.karate.e05b363d-89ed-43c5-8342-a7d3c25e7ca4@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;qlzBazadKF1iAOeL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d2811ec4-566c-4e3f-9493-4bbce2d34daf@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;qqbxRT4bYfKjdKkz&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.9628f2c1-c1f6-402a-8bb8-94180ea72a53@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;r6PRULvT40X1kq39&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.1a2ecd32-190a-42f3-b72b-bdbb226a30f3@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;rsVi4lOLJiW0RJjI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d47aed16-2dbc-48f8-baab-66b32d45a7e8@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;s3mT450yOB1aSRRE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ff0e25dd-0d6f-4be8-a0f8-c49237965406@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;sDvYJ60utWdSd9sH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.bf7866b0-0bef-4a1a-823b-6d133cf9efc7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;sGMrj1zB28uaLRF5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d1964027-5b24-4358-8ff8-292de8b14cd7@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;sMXXF6GDMWyuacXr&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.49ad0f99-36d6-4c07-941b-7afa1dc12f00@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;sMnn1ok0yf6tWZ2e&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Test Robot&quot;,
+            &quot;email&quot;: &quot;robot_test_user_1761522759@example.com&quot;,
+            &quot;password&quot;: &quot;Test1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;t4iSAMpvPIbtqZu1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.08e578b7-34e8-4470-9158-0e2baf00d17f@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;tJWr8gMIzSKZIk4j&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.a379ad10-2383-40cb-bb82-5749ea3ec88e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;u91lioa2tCIrGmBh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.d715d973-6756-4da8-9dcb-f94bb1573ba3@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;uHvsXL6xcxvJR0aT&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Nuevo&quot;,
+            &quot;email&quot;: &quot;usuario.karate.29252532-5bc8-4248-b86d-f3f210857c7d@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ug4o0ZruMJ6rQTxc&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.18d5733a-176c-4acf-92d1-630fecaac714@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;umLcXyUXZ5eXYQ2Q&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Lee Torp-Veum&quot;,
+            &quot;email&quot;: &quot;leetorp-veum_Keeling32@serverest.dev&quot;,
+            &quot;password&quot;: &quot;knvc57IrQCHK&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;unA86YtMFfSbM4i6&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.bd25c5bc-20dd-42e8-a093-08af9cada59c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;uoJp7qhjuIzI7gj5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.fcd3dbbb-120a-4068-897d-e17372146e8e@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;vGHqmzyOudsgxlpa&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Gabriela&quot;,
+            &quot;email&quot;: &quot;gabrielaferreiragi@gmail.com&quot;,
+            &quot;password&quot;: &quot;40198733Vo*&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;vRTdjN2FHMo5VYTM&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Jared Corwin&quot;,
+            &quot;email&quot;: &quot;jaredcorwin_Leannon2@serverest.dev&quot;,
+            &quot;password&quot;: &quot;kyln5kEFnIkM&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;w0fi559w51300qOw&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;User number 2295&quot;,
+            &quot;email&quot;: &quot;name.2295@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;wVE3iv1UROcYxaU0&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Shelia Doyle&quot;,
+            &quot;email&quot;: &quot;sheliadoyle46@serverest.dev&quot;,
+            &quot;password&quot;: &quot;vKzjL1kAvokh&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;wp3OhErADXuHbIJ1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Consulta&quot;,
+            &quot;email&quot;: &quot;usuario.karate.752039b3-f0e3-4a9f-9a82-d755a5b354fe@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;xFU3wqIUgBZStNYO&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.ca595f04-302b-439e-b85e-4c996c3866da@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;xKXGhQXCfuf5C3wf&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.bc4b6f6e-96bd-4456-811a-6f506a3b0945@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;xUltD3ZHFweVuoJV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Natalie Mann&quot;,
+            &quot;email&quot;: &quot;nataliemann.Howe@serverest.dev&quot;,
+            &quot;password&quot;: &quot;luxhYmWv_fEH&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;xntamnKTfh0qAZPt&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Actualizar&quot;,
+            &quot;email&quot;: &quot;usuario.karate.c2741c6e-55e9-4ecd-bc15-27cd06b86ec9@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;yH2qGvYxUHcdZTY1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Karate&quot;,
+            &quot;email&quot;: &quot;usuario.karate.5fc11a09-ecf1-47de-8b9e-3448d1be352c@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;yJyJxqA5AWevjKro&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Alonzo Powlowski&quot;,
+            &quot;email&quot;: &quot;alonzopowlowski.Nolan@serverest.dev&quot;,
+            &quot;password&quot;: &quot;FGHEdMpwIrQX&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;zHpLIQetBpcENj63&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Edgardo Fernandez&quot;,
+            &quot;email&quot;: &quot;contacto.turron@gmail.com.pe&quot;,
+            &quot;password&quot;: &quot;turroncitoelbello&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;zSpEecby74MRbmO4&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario Modificado&quot;,
+            &quot;email&quot;: &quot;usuario.karate.123f769a-bd4c-4aed-afe1-8dc0cf353dbe@test.com&quot;,
+            &quot;password&quot;: &quot;1234&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;zY5GytLkpoXOiZDY&quot;
+        }
+    ]
+}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref passed">11</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Validar que quantity sea un número mayor o igual a 0</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match response.quantidade == &#39;#? _ &gt;= 0&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2.1:23]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">listar</a><a class="badge badge-primary" href="karate-tags.html">usuarios</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2.1:23]</span>
+                <span class="scenario-name">Obtener usuarios filtrando por parámetros válidos</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>459</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2.1:23]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2.1:23]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="1.4">01:39:46.128 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.1:23]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure headers = { &#39;Content-Type&#39;: &#39;application/json&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.1:23]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>path usuarios = &#39;/usuarios&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.17">
+      <div class="step-ref passed">17</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>params { _id: &#39;#(ID)&#39;, nome: &#39;#(nombre)&#39;, email: &#39;#(email)&#39;, password: &#39;#(password)&#39;, administrador: &#39;#(admin)&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.18">
+      <div class="step-ref passed">18</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">456</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="1.18">01:39:46.136 request:
+1 &gt; GET https://serverest.dev/usuarios?password=1234&amp;administrador=true&amp;nome=Juan&amp;email=juan%40mail.com
+1 &gt; Content-Type: application/json
+1 &gt; Host: serverest.dev
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.16)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+01:39:46.582 response time in milliseconds: 446
+1 &lt; 200
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-download-options: noopen
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-xss-protection: 1; mode=block
+1 &lt; content-type: application/json; charset=utf-8
+1 &lt; x-cloud-trace-context: 2e551df714ed4018d349bafa8cf8894d
+1 &lt; date: Mon, 27 Oct 2025 06:39:46 GMT
+1 &lt; server: Google Frontend
+1 &lt; Content-Length: 43
+{
+    &quot;quantidade&quot;: 0,
+    &quot;usuarios&quot;: []
+}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.19">
+      <div class="step-ref passed">19</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2.2:24]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">listar</a><a class="badge badge-primary" href="karate-tags.html">usuarios</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2.2:24]</span>
+                <span class="scenario-name">Obtener usuarios filtrando por parámetros válidos</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>982</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2.2:24]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2.2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="2.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="2.4">01:39:46.598 karate.env system property was: null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="2.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure headers = { &#39;Content-Type&#39;: &#39;application/json&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.2:24]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="2.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>path usuarios = &#39;/usuarios&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="2.17">
+      <div class="step-ref passed">17</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>params { _id: &#39;#(ID)&#39;, nome: &#39;#(nombre)&#39;, email: &#39;#(email)&#39;, password: &#39;#(password)&#39;, administrador: &#39;#(admin)&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="2.18">
+      <div class="step-ref passed">18</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">978</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="2.18">01:39:46.604 request:
+1 &gt; GET https://serverest.dev/usuarios?password=5678&amp;administrador=false&amp;nome=Ana&amp;email=ana%40mail.com
+1 &gt; Content-Type: application/json
+1 &gt; Host: serverest.dev
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.16)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+01:39:47.577 response time in milliseconds: 973
+1 &lt; 200
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-download-options: noopen
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-xss-protection: 1; mode=block
+1 &lt; content-type: application/json; charset=utf-8
+1 &lt; x-cloud-trace-context: ec10a9ba86cd1aab3aa6e5283042ab12
+1 &lt; date: Mon, 27 Oct 2025 06:39:47 GMT
+1 &lt; server: Google Frontend
+1 &lt; Content-Length: 43
+{
+    &quot;quantidade&quot;: 0,
+    &quot;usuarios&quot;: []
+}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="2.19">
+      <div class="step-ref passed">19</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

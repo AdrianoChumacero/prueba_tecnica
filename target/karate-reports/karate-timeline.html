@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features\/usuarios\/delete_usuario[1:6]","start":1761547182050,"end":1761547184472,"title":"features\/usuarios\/delete_usuario[1:6] 01:39:42.050-01:39:44.472 Eliminar usuario existente"},{"id":2,"group":1,"content":"features\/usuarios\/get_usuario_id[1:11]","start":1761547187715,"end":1761547188616,"title":"features\/usuarios\/get_usuario_id[1:11] 01:39:47.715-01:39:48.616 Consultar usuario por ID existente"},{"id":3,"group":1,"content":"features\/usuarios\/get_usuario_id[2.1:41]","start":1761547188617,"end":1761547189050,"title":"features\/usuarios\/get_usuario_id[2.1:41] 01:39:48.617-01:39:49.050 Consultar usuario con ID inválido"},{"id":4,"group":1,"content":"features\/usuarios\/get_usuario_id[2.2:42]","start":1761547189066,"end":1761547189496,"title":"features\/usuarios\/get_usuario_id[2.2:42] 01:39:49.066-01:39:49.496 Consultar usuario con ID inválido"},{"id":5,"group":1,"content":"features\/usuarios\/get_usuario_id[3.1:53]","start":1761547189502,"end":1761547189951,"title":"features\/usuarios\/get_usuario_id[3.1:53] 01:39:49.502-01:39:49.951 Consultar usuario con ID de 16 caracteres inexistente"},{"id":6,"group":1,"content":"features\/usuarios\/get_usuario_id[3.2:54]","start":1761547189957,"end":1761547190400,"title":"features\/usuarios\/get_usuario_id[3.2:54] 01:39:49.957-01:39:50.400 Consultar usuario con ID de 16 caracteres inexistente"},{"id":7,"group":1,"content":"features\/usuarios\/get_usuario_id[3.3:55]","start":1761547190406,"end":1761547190867,"title":"features\/usuarios\/get_usuario_id[3.3:55] 01:39:50.406-01:39:50.867 Consultar usuario con ID de 16 caracteres inexistente"},{"id":8,"group":1,"content":"features\/usuarios\/get_usuarios[1:9]","start":1761547184943,"end":1761547186118,"title":"features\/usuarios\/get_usuarios[1:9] 01:39:44.943-01:39:46.118 Obtener todos los usuarios registrados"},{"id":9,"group":1,"content":"features\/usuarios\/get_usuarios[2.1:23]","start":1761547186128,"end":1761547186581,"title":"features\/usuarios\/get_usuarios[2.1:23] 01:39:46.128-01:39:46.581 Obtener usuarios filtrando por parámetros válidos"},{"id":10,"group":1,"content":"features\/usuarios\/get_usuarios[2.2:24]","start":1761547186582,"end":1761547187576,"title":"features\/usuarios\/get_usuarios[2.2:24] 01:39:46.582-01:39:47.576 Obtener usuarios filtrando por parámetros válidos"},{"id":11,"group":1,"content":"features\/usuarios\/post_usuarios[1:8]","start":1761547191017,"end":1761547192482,"title":"features\/usuarios\/post_usuarios[1:8] 01:39:51.017-01:39:52.482 Crear usuario y luego intentar duplicarlo"},{"id":12,"group":1,"content":"features\/usuarios\/put_usuario[1:9]","start":1761547192553,"end":1761547193998,"title":"features\/usuarios\/put_usuario[1:9] 01:39:52.553-01:39:53.998 Modificar información de un usuario existente"},{"id":13,"group":1,"content":"features\/usuarios\/put_usuario[2.1:41]","start":1761547194004,"end":1761547194990,"title":"features\/usuarios\/put_usuario[2.1:41] 01:39:54.004-01:39:54.990 Intentar actualizar usuario con email no válido"},{"id":14,"group":1,"content":"features\/usuarios\/put_usuario[3:44]","start":1761547194991,"end":1761547196900,"title":"features\/usuarios\/put_usuario[3:44] 01:39:54.991-01:39:56.900 Intentar actualizar usuario con email ya registrado"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
